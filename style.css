@@ -1,0 +1,174 @@
+:root {
+    --primary: #3b82f6;
+    --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    --card-bg: rgba(255, 255, 255, 0.1);
+    --text-main: #ffffff;
+    --text-dim: #cbd5e1;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--bg-gradient);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 480px;
+}
+
+.hero-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.hero-section h1 span {
+    color: var(--primary);
+}
+
+.hero-section p {
+    color: var(--text-dim);
+    font-weight: 300;
+}
+
+.weather-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 32px;
+    border-radius: 32px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.search-area {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+input {
+    flex: 1;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    color: white;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: var(--primary);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+button {
+    width: 54px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.location-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.header-info h2 { font-size: 24px; }
+.header-info p { color: var(--text-dim); font-size: 14px; }
+
+.temp-section { text-align: center; margin: 40px 0; }
+.temp-main { 
+    font-size: 90px; 
+    font-weight: 800; 
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    background: rgba(59, 130, 246, 0.2);
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #60a5fa;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.data-box {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    border-radius: 24px;
+    text-align: left;
+}
+
+.data-box i {
+    color: var(--primary);
+    width: 18px;
+    margin-bottom: 8px;
+}
+
+.data-box small {
+    display: block;
+    color: var(--text-dim);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.data-box div { font-size: 20px; font-weight: 600; }
+
+.high { color: #f87171; margin-right: 8px; }
+.low { color: #60a5fa; }
+
+.hidden { display: none; }
+
+.status-msg {
+    text-align: center;
+    padding: 40px 0;
+    color: var(--text-dim);
+}
+
+.status-msg i {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 15px;
+    opacity: 0.5;
+}

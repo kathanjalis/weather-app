@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast`</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    
+    <div class="app-container">
+        <header class="hero-section">
+            <h1>Sky<span>Cast</span></h1>
+            <p>Real-time weather analytics for any location</p>
+        </header>
+
+        <div class="weather-card">
+            <div class="search-area">
+                <input type="text" id="cityInput" placeholder="Enter city name...">
+                <button id="searchBtn">
+                    <i data-lucide="search"></i>
+                </button>
+            </div>
+
+            <div id="loading" class="hidden">Updating weather...</div>
+
+            <div id="weatherContent" class="hidden">
+                <div class="header-info">
+                    <div class="location-box">
+                        <i data-lucide="map-pin"></i>
+                        <h2 id="cityName">--</h2>
+                    </div>
+                    <p id="localTime">--</p>
+                </div>
+                
+                <div class="temp-section">
+                    <div class="temp-main"><span id="currTemp">--</span>°</div>
+                    <div class="status-badge" id="weatherDesc">--</div>
+                </div>
+
+                <div class="details-grid">
+                    <div class="data-box">
+                        <i data-lucide="droplets"></i>
+                        <small>Humidity</small>
+                        <div id="humidityVal">--%</div>
+                    </div>
+                    <div class="data-box">
+                        <i data-lucide="sun"></i>
+                        <small>UV Index</small>
+                        <div id="uvIndex">--</div>
+                    </div>
+                    <div class="data-box">
+                        <i data-lucide="eye"></i>
+                        <small>Visibility</small>
+                        <div id="visibility">-- km</div>
+                    </div>
+                    <div class="data-box">
+                        <i data-lucide="gauge"></i>
+                        <small>Pressure</small>
+                        <div id="pressure">-- hPa</div>
+                    </div>
+                    <div class="data-box">
+                        <i data-lucide="thermometer"></i>
+                        <small>High / Low</small>
+                        <div><span class="high" id="maxTemp">--°</span> <span class="low" id="minTemp">--°</span></div>
+                    </div>
+                    <div class="data-box">
+                        <i data-lucide="cloud-rain"></i>
+                        <small>Rain Chance</small>
+                        <div id="rainChance">--%</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="welcomeMsg" class="status-msg">
+                <i data-lucide="navigation"></i>
+                <p>Allow location access or search for a city to begin.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
